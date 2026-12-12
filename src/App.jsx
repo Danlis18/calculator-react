@@ -4,7 +4,7 @@ import './App.css'
 function App() {
   return (
     <main>
-      <h1>Калькулятор</h1>
+      <h1>Калькулятор v2</h1>
       <Calculator />
     </main>
   )
