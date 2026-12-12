@@ -1,0 +1,35 @@
+main {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 0 16px;
+}
+
+.calculator {
+  display: grid;
+  gap: 12px;
+}
+
+.calculator label {
+  display: grid;
+  gap: 4px;
+}
+
+.calculator input,
+.calculator select,
+.calculator button {
+  font-size: 1rem;
+  padding: 8px;
+}
+
+.calculator button {
+  cursor: pointer;
+}
+
+[role='status'] {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.error {
+  color: #b00020;
+}
